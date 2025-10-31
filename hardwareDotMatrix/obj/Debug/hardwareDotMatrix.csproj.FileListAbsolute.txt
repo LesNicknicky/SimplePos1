@@ -1,0 +1,10 @@
+C:\Users\Rahiem Lebh\source\repos\hardwareDotMatrix\bin\Debug\hardwareDotMatrix.exe.config
+C:\Users\Rahiem Lebh\source\repos\hardwareDotMatrix\bin\Debug\hardwareDotMatrix.exe
+C:\Users\Rahiem Lebh\source\repos\hardwareDotMatrix\bin\Debug\hardwareDotMatrix.pdb
+C:\Users\Rahiem Lebh\source\repos\hardwareDotMatrix\obj\Debug\hardwareDotMatrix.csproj.AssemblyReference.cache
+C:\Users\Rahiem Lebh\source\repos\hardwareDotMatrix\obj\Debug\hardwareDotMatrix.Properties.Resources.resources
+C:\Users\Rahiem Lebh\source\repos\hardwareDotMatrix\obj\Debug\hardwareDotMatrix.csproj.GenerateResource.cache
+C:\Users\Rahiem Lebh\source\repos\hardwareDotMatrix\obj\Debug\hardwareDotMatrix.csproj.CoreCompileInputs.cache
+C:\Users\Rahiem Lebh\source\repos\hardwareDotMatrix\obj\Debug\hardwareDotMatrix.exe
+C:\Users\Rahiem Lebh\source\repos\hardwareDotMatrix\obj\Debug\hardwareDotMatrix.pdb
+C:\Users\Rahiem Lebh\source\repos\hardwareDotMatrix\obj\Debug\hardwareDotMatrix.exe.config
